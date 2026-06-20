@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of The VDP
+node SMS · SMS · ⟦The VDP:SMS:268f88⟧
+
+WHO   — The VDP — more colour than the rival · electrical
+WHAT  — more colour than the rival · electrical
+WHERE — SMS · SEGA MASTER SYSTEM (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — The Video Display Processor, descended from the TI TMS9918, painting 256×192 with 32 on-screen colours from a 64-colour palette — a visible step past the NES.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  more colour than the rival · electrical
+
+spoken token : neis-kreth-stak   ·   hex : 268f88
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Sega Card",
+  "universe": "SMS · The Sega Card (exereunesis)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Sega Card:SMS:086114⟧",
+  "carbon": "the-sms-card.carbon.tiff (TIFF)",
+  "silicon": "the-sms-card.silicon.png (PNG)",
+  "seal_sha256": "5c39ec2681a5a71def27affe4cc49922ae7ea2cfeb64d28e186e795bc219fa4a",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

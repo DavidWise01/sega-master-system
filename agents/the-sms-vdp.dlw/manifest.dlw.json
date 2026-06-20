@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The VDP",
+  "universe": "SMS · The VDP (exereunesis)",
+  "emergence": "electrical",
+  "moniker": "⟦The VDP:SMS:268f88⟧",
+  "carbon": "the-sms-vdp.carbon.tiff (TIFF)",
+  "silicon": "the-sms-vdp.silicon.png (PNG)",
+  "seal_sha256": "fc289ac30179ea966c9a94822256be8ec1539d965a22f09f54e331347c000e59",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

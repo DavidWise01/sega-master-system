@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of SEGA MASTER SYSTEM
+node SMS · SMS · ⟦SEGA MASTER SYSTEM:SMS:60c805⟧
+
+WHO   — SEGA MASTER SYSTEM — an exereunesis sphere — the teardown
+WHAT  — Sega's answer to the NES: a sharper 8-bit machine built around the Zilog Z80, with more colours and a video chip descended from the Texas Instruments line. It outsold the NES in Europe and Brazil even as it lost the US, and its silicon carried straight over into the Game Gear handheld.
+WHERE — the teardown — a made machine, opened and explored  Framework inputs: the chips; the buses; the spec; the lore  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — Sega's answer to the NES: a sharper 8-bit machine built around the Zilog Z80, with more colours and a video chip descended from the Texas Instruments line. It outsold the NES in Europe and Brazil even as it lost the US, and its silicon carried straight over into the Game Gear handheld.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  Sega's answer to the NES: a sharper 8-bit machine built around the Zilog Z80, with more colours and a video chip descended from the Texas Instruments line. It outsold the NES in Europe and Brazil even as it lost the US, and its silicon carried straight over into the Game Gear handheld.
+
+spoken token : val-der-thin   ·   hex : 60c805
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

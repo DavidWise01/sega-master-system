@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Work RAM",
+  "universe": "SMS · Work RAM (exereunesis)",
+  "emergence": "natural",
+  "moniker": "⟦Work RAM:SMS:6c4b1e⟧",
+  "carbon": "the-sms-ram.carbon.tiff (TIFF)",
+  "silicon": "the-sms-ram.silicon.png (PNG)",
+  "seal_sha256": "9a5a0323c0ea86090bdc03d7afda005dbde87db3273616743eb8713ac11c1262",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

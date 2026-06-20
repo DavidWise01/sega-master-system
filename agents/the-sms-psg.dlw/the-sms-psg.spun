@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of The PSG
+node SMS · SMS · ⟦The PSG:SMS:f5e3c6⟧
+
+WHO   — The PSG — four square-wave voices · natural
+WHAT  — four square-wave voices · natural
+WHERE — SMS · SEGA MASTER SYSTEM (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — The Texas Instruments SN76489 programmable sound generator: three square channels and one noise channel — the chiptune voice of the machine.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  four square-wave voices · natural
+
+spoken token : mon-vaer-vurn   ·   hex : f5e3c6
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

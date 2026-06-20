@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "SEGA MASTER SYSTEM",
+  "universe": "SMS · SEGA MASTER SYSTEM (exereunesis · the teardown)",
+  "emergence": "",
+  "moniker": "⟦SEGA MASTER SYSTEM:SMS:60c805⟧",
+  "carbon": "sega-master-system.carbon.tiff (TIFF)",
+  "silicon": "sega-master-system.silicon.png (PNG)",
+  "seal_sha256": "c76fd094c89cab3f7e290e563db97351ae11be84cdb8a2876b3ca2bab365b058",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

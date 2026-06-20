@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Z80",
+  "universe": "SMS · The Z80 (exereunesis)",
+  "emergence": "electrical",
+  "moniker": "⟦The Z80:SMS:7ebe31⟧",
+  "carbon": "the-sms-z80.carbon.tiff (TIFF)",
+  "silicon": "the-sms-z80.silicon.png (PNG)",
+  "seal_sha256": "9174ab38eb0025614ee6825e26a59711155a6c99554441078b6a2a8aaf53ca15",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

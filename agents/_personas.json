@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "the-sms-z80",
+    "name": "The Z80",
+    "epithet": "the 8-bit workhorse · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The Z80:SMS:7ebe31⟧"
+  },
+  {
+    "slug": "the-sms-vdp",
+    "name": "The VDP",
+    "epithet": "more colour than the rival · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The VDP:SMS:268f88⟧"
+  },
+  {
+    "slug": "the-sms-psg",
+    "name": "The PSG",
+    "epithet": "four square-wave voices · natural",
+    "emergence": "natural",
+    "moniker": "⟦The PSG:SMS:f5e3c6⟧"
+  },
+  {
+    "slug": "the-sms-ram",
+    "name": "Work RAM",
+    "epithet": "the small scratch · natural",
+    "emergence": "natural",
+    "moniker": "⟦Work RAM:SMS:6c4b1e⟧"
+  },
+  {
+    "slug": "the-sms-card",
+    "name": "The Sega Card",
+    "epithet": "the slim format · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Sega Card:SMS:086114⟧"
+  },
+  {
+    "slug": "the-sms-3d",
+    "name": "The SegaScope 3-D",
+    "epithet": "stereoscopic shutter · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The SegaScope 3-D:SMS:502100⟧"
+  },
+  {
+    "slug": "the-sms-lineage",
+    "name": "The Game Gear Lineage",
+    "epithet": "the architecture, shrunk · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Game Gear Lineage:SMS:b0b6c7⟧"
+  }
+]

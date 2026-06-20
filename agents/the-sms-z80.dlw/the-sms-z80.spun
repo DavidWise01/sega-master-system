@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of The Z80
+node SMS · SMS · ⟦The Z80:SMS:7ebe31⟧
+
+WHO   — The Z80 — the 8-bit workhorse · electrical
+WHAT  — the 8-bit workhorse · electrical
+WHERE — SMS · SEGA MASTER SYSTEM (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — Zilog Z80 at ~3.58 MHz — the era's other great 8-bit CPU, shared with arcades and home computers. The brain of the Master System and later the Game Gear.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  the 8-bit workhorse · electrical
+
+spoken token : phyl-gram-xas   ·   hex : 7ebe31
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0
