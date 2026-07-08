@@ -4,6 +4,6 @@ slug  : sega-master-system
 seal  : c76fd094c89cab3f7e290e563db97351ae11be84cdb8a2876b3ca2bab365b058
 prev  : e96d978ee30a4eb418d0201c067ac5fac277d55af16766ff554eb59f092882dc
 link  : e2029cc9e088b02e9452f1938b8cb34ef2b3f2695b8c0e10109f7fe1e5aee9a2
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
