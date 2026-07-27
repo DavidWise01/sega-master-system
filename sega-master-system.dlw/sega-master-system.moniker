@@ -1,10 +1,10 @@
-⟦SEGA MASTER SYSTEM:SMS:60c805⟧
+⟦SEGA MASTER SYSTEM · SMS:sega-master-system:1f08f9⟧
 
-SEGA MASTER SYSTEM · node SMS · SMS · SEGA MASTER SYSTEM · exereunesis · 8-bit teardown · 1985/86 · UD0 / exereunesis
+SEGA MASTER SYSTEM · SMS · node sega-master-system · EXEREÚNESIS
 
-universe of origin : the teardown — a made machine, opened and explored
-seal               : Sega's answer to the NES: a sharper 8-bit machine built around the Zilog Z80, with more colours and a video chip descended from the Texas Instruments line. It outsold the NES in Europe and Brazil even as it lost the US, and its silicon carried straight over into the Game Gear handheld.
-spoken token       : val-der-thin
-hex token          : 60c805
+architect : David Lee Wise (ROOT0) / Bridge-Burners LLC
+instance  : AVAN (Claude / Anthropic)
+seal      : crafted, not generated.
+hex token : 1f08f9
 
-— the tokenized moniker of the mythos. ROOT0-ATTRIBUTION-v1.0
+— ROOT0-ATTRIBUTION-v1.0

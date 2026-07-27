@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 831
 slug  : sega-master-system
-seal  : c76fd094c89cab3f7e290e563db97351ae11be84cdb8a2876b3ca2bab365b058
-prev  : e96d978ee30a4eb418d0201c067ac5fac277d55af16766ff554eb59f092882dc
-link  : e2029cc9e088b02e9452f1938b8cb34ef2b3f2695b8c0e10109f7fe1e5aee9a2
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+seal  : 1f08f9a26736297cc55de3d093b720b0134dc9fdcc5392bf7406294860a99aa7
+prev  : 46132d54e1fbaa41de051f85e6d64e42a662b3f8feb5be63e40737fc60ab195a
+link  : 9c972616cb5216f928e5202a4e89ab4fcc0be5c0b2b950fe1620bff4ea6265c2
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
